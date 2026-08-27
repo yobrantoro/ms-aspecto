@@ -1,0 +1,28 @@
+{
+  "id": "com.soysandi.tema",
+  "name": "Aspecto de Maker Studio",
+  "version": "1.0.4",
+  "apiVersion": "1.0.0",
+  "main": "index.js",
+  "authors": [
+    {
+      "name": "SoySandi",
+      "url": "https://github.com/yobrantoro"
+    }
+  ],
+  "description": "Cambia el aspecto del editor: colores, fuente, esquinas y tamaño. Trae paletas, deja hacerte las tuyas, cargar fuentes de tu ordenador, y avisa si algo no se va a leer bien.",
+  "tags": [
+    "editor",
+    "tema",
+    "aspecto",
+    "colores",
+    "fuentes",
+    "personalizacion"
+  ],
+  "permissions": [
+    "ui.dialogs",
+    "ui.toasts",
+    "fs.project"
+  ],
+  "homepage": "https://github.com/yobrantoro/ms-aspecto"
+}
