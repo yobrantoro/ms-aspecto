@@ -100,6 +100,26 @@ export const PALETAS = {
       "--border": "#8a8a8a",
       "--accent": "#ffd400", "--accent-hover": "#ffe450", "--accent-muted": "#5a4c00", "--accent-text": "#000000"
     }
+  },
+  "nova": {
+    nombre: "Nova",
+    descripcion: "Violeta medianoche con resalte magenta neon. La mas vistosa de las cinco.",
+    // Fondos en HSL (h=265 violeta, s=46) subiendo solo la luminosidad, para que
+    // las cinco capas de fondo se lean como UNA escala y no como colores
+    // sueltos. El resalte es a mano (un magenta que no sale de ese tono girando
+    // la rueda de color, si no acercandolo) y el resto de --accent-* se deriva
+    // de el con las mismas funciones que usa "Generar desde un color".
+    //
+    // Contraste medido, no a ojo (ver tools/test-tema.mjs): el borde se probo
+    // en L=30 (1.66, justo raspando el minimo de 1.6) y se subio a L=36 (2.00)
+    // para que quede con margen de verdad.
+    colores: {
+      "--bg-primary": "#130b1e", "--bg-secondary": "#1f1230", "--bg-tertiary": "#2a1943",
+      "--bg-hover": "#392159", "--input-bg": "#0e0816",
+      "--text-primary": "#efeef2", "--text-secondary": "#bbb3c6", "--text-tertiary": "#827396",
+      "--border": "#553286",
+      "--accent": "#ff4fd8", "--accent-hover": "#ff6fdf", "--accent-muted": "#662056", "--accent-text": "#101010"
+    }
   }
 };
 
